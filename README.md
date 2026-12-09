@@ -4,14 +4,12 @@ A simple Discord bot that only allows "chained messages" in a desired channel.
 
 ## Introduction
 
-Have you ever experienced a friend type a symbol or phrase, and then someone else 1-up's your friend with two?
-Then another person comes along and 1-up's that person's two with three, and then four, then five... etc.
+Have you ever experienced a friend send a symbol or phrase in a Discord channel and then observed another friend send a message with that symbol incremented or duplicated?
+Have you then seen yet another person come along and up the previous message of two with three, and beyond?
 
+If you have, then I'm certain that you've witnessed a bad actor come along and ruin the streak by sending a message out of sequence.
 
-### But, then some *idiot* comes along and ruins your fun typing something different forcing everyone to start over.
-
-Well, if you are such an individual, you've come to the right place, because this Discord bot **WILL NOT LET YOU**
-(or your dumb friend) type **anything** besides the next quantity of your symbol or phrase!
+If you are such an individual, then you've come to the right place. This Discord bot **will not let you** (or a bad actor) send **any message** besides the next iteration of your symbol or phrase!
 
 
 # Setup
